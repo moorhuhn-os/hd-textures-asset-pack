@@ -43,7 +43,7 @@ def _virtual_paths(env, mod: str) -> dict[tuple[str, int], str]:
             if ptr["m_FileID"] != 0:
                 continue
             parts = asset_path.split("/")
-            # packages/org.mhkose.mod.<mod>/... -> <mod>/...
+            # packages/org.mhos.mod.<mod>/... -> <mod>/...
             if len(parts) > 2 and parts[0].lower() == "packages" and parts[1].lower().endswith("." + mod):
                 paths[(obj.assets_file.name, ptr["m_PathID"])] = (mod + "/" + "/".join(parts[2:])).lower()
     return paths

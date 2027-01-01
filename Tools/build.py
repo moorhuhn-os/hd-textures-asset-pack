@@ -60,8 +60,8 @@ MIN_DETAIL = 1.5      # luminance standard deviation (0..255) below which a text
 
 
 def default_mod_folder(mod: str) -> str:
-    """The local build of the mod in the sibling repository mhk-os-<mod>-mod."""
-    return os.path.join(os.path.dirname(ROOT), f"mhk-os-{mod}-mod", "Builds", "Mods", "StandaloneOSX", mod)
+    """The local build of the mod in the sibling repository mh-os-<mod>-mod."""
+    return os.path.join(os.path.dirname(ROOT), f"mh-os-{mod}-mod", "Builds", "Mods", "StandaloneOSX", mod)
 
 
 def is_track_texture(path: str) -> bool:
@@ -230,7 +230,7 @@ def save_manifest(manifest: dict) -> None:
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--mod", action="append", default=[], metavar="ID=DIR",
-                   help="a mod folder with the bundles and Assets/ (default: the local build in ../../mhk-os-<id>-mod)")
+                   help="a mod folder with the bundles and Assets/ (default: the local build in ../../mh-os-<id>-mod)")
     p.add_argument("--mods", default=",".join(MODS), help="comma separated pack ids (default: every core mod)")
     p.add_argument("--only", action="append", default=[], metavar="GLOB", help="only virtual paths matching a glob")
     p.add_argument("--force", action="store_true", help="rebuild textures that are up to date")

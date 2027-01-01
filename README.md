@@ -5,7 +5,7 @@
 <h1 align="center">HD Textures</h1>
 
 <p align="center">
-  Track textures at 2 or 4 times the original size for <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>.
+  Track textures at 2 or 4 times the original size for <a href="https://github.com/moorhuhn-os/mh-os">Moorhuhn: Open Source</a>.
 </p>
 
 ## Installation
